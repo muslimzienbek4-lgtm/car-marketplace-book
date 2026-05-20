@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "894514671896",
+    "project_id": "car-marketplace-book",
+    "storage_bucket": "car-marketplace-book.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:894514671896:android:0d28f4ac12dc04cefaae6d",
+        "android_client_info": {
+          "package_name": "com.example.car_marketplace_book"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAcLXlwAG6DHIpUkUJwOB5yHokPY6Bmd9c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

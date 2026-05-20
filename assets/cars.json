@@ -1,0 +1,130 @@
+[
+  {
+    "id": 1,
+    "name": "Toyota Camry 70",
+    "brand": "Toyota",
+    "imageUrl": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?q=80&w=1200&auto=format&fit=crop",
+    "price": 14500000,
+    "oldPrice": 15200000,
+    "year": 2021,
+    "mileage": 42000,
+    "transmission": "Automatic",
+    "color": "White",
+    "description": "Reliable sedan with comfortable interior and smooth driving experience.",
+    "isFeatured": true,
+    "trims": [
+      {
+        "title": "Comfort",
+        "desc": "2.5L • Cloth interior • Rear camera"
+      },
+      {
+        "title": "Elegance",
+        "desc": "2.5L • Leather seats • Heated seats"
+      },
+      {
+        "title": "Prestige",
+        "desc": "2.5L • Full options • Parking sensors"
+      }
+    ],
+    "rating": 4.8,
+    "reviews": 126,
+    "sellerName": "AutoCity Motors",
+    "location": "Almaty"
+  },
+  {
+    "id": 2,
+    "name": "Hyundai Elantra",
+    "brand": "Hyundai",
+    "imageUrl": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1200&auto=format&fit=crop",
+    "price": 9800000,
+    "oldPrice": null,
+    "year": 2020,
+    "mileage": 53000,
+    "transmission": "Automatic",
+    "color": "Black",
+    "description": "Stylish compact sedan suitable for city driving and daily use.",
+    "isFeatured": true,
+    "trims": [
+      {
+        "title": "Base",
+        "desc": "1.6L • Manual • Basic package"
+      },
+      {
+        "title": "Active",
+        "desc": "1.6L • Automatic • Multimedia system"
+      },
+      {
+        "title": "Style",
+        "desc": "2.0L • Camera • Full options"
+      }
+    ],
+    "rating": 4.6,
+    "reviews": 94,
+    "sellerName": "Premium Auto Hub",
+    "location": "Astana"
+  },
+  {
+    "id": 3,
+    "name": "BMW X5",
+    "brand": "BMW",
+    "imageUrl": "https://images.unsplash.com/photo-1553440569-bcc63803a83d?q=80&w=1200&auto=format&fit=crop",
+    "price": 23500000,
+    "oldPrice": 24500000,
+    "year": 2019,
+    "mileage": 68000,
+    "transmission": "Automatic",
+    "color": "Gray",
+    "description": "Premium SUV with spacious cabin and modern technology.",
+    "isFeatured": false,
+    "trims": [
+      {
+        "title": "Business",
+        "desc": "3.0L • Leather • Parking assist"
+      },
+      {
+        "title": "Exclusive",
+        "desc": "3.0L • Panoramic roof • Heated seats"
+      },
+      {
+        "title": "M Sport",
+        "desc": "Sport package • Premium sound • Full safety"
+      }
+    ],
+    "rating": 4.9,
+    "reviews": 178,
+    "sellerName": "Luxury Drive",
+    "location": "Shymkent"
+  },
+  {
+    "id": 4,
+    "name": "Kia K5",
+    "brand": "Kia",
+    "imageUrl": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?q=80&w=1200&auto=format&fit=crop",
+    "price": 13200000,
+    "oldPrice": 13800000,
+    "year": 2022,
+    "mileage": 26000,
+    "transmission": "Automatic",
+    "color": "Blue",
+    "description": "Modern sedan with sporty design and good safety features.",
+    "isFeatured": true,
+    "trims": [
+      {
+        "title": "Classic",
+        "desc": "2.0L • Basic package • Cloth interior"
+      },
+      {
+        "title": "Comfort",
+        "desc": "2.5L • Leather • Heated steering wheel"
+      },
+      {
+        "title": "GT Line",
+        "desc": "2.5L Turbo • Sport package • Full options"
+      }
+    ],
+    "rating": 4.7,
+    "reviews": 110,
+    "sellerName": "NextGen Cars",
+    "location": "Karaganda"
+  }
+]
